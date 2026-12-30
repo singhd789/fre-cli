@@ -71,6 +71,7 @@ are needed:
 
 - Directory that will include folders and files for container set-up and output
   (could be named `workflow-output` for example)
+
     - Create an empty `workflow-output` folder in an area with ample space as
       this is where the post-processing run output will be populated.
     - This setup/output directory consists of a few subdirectories, pp, ptmp,
