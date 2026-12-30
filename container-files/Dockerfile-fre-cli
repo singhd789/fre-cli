@@ -43,7 +43,7 @@ RUN conda env create --file ${env_location}/cylc-flow-tools.yaml -p ${env_locati
   && conda clean --all --yes
 
 #Make conda environment editable? (if you need to install other packages)
-RUN chmod -R 777 ${env_location}
+#RUN chmod -R 777 ${env_location}
 
 # Keeping in comment for now - might be useful for cylc workflow-state or tui things
 #RUN conda install urwid==2.*
